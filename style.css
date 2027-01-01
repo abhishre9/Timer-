@@ -1,0 +1,127 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101114;
+    color: #ffffff;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main application container */
+.container {
+    width: 90%;
+    max-width: 400px;
+    background: #1c1e23;
+    padding: 30px 22px;
+    border-radius: 24px;
+    text-align: center;
+}
+
+/* App heading */
+h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+p {
+    color: #999da8;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* Countdown display */
+.timer {
+    font-size: 64px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Preset buttons */
+.presets {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 15px;
+    background: #30333b;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Main controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.controls button:first-child {
+    background: #b8f36b;
+    color: #151515;
+    font-weight: bold;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+.timer-wrapper {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin: 25px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-ring {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform: rotate(90deg) scaleX(-1);
+}
+
+.progress-background,
+.progress-bar {
+    fill: none;
+    stroke-width: 10;
+}
+
+.progress-background {
+    stroke: #393b43;
+}
+
+.progress-bar {
+    stroke: #b5ff55;
+    stroke-linecap: round;
+    stroke-dasharray: 565.49;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 0.3s linear;
+}
+
+.timer {
+    position: relative;
+    z-index: 1;
+    font-size: 48px;
+    font-weight: bold;
+}

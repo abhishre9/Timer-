@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+  
+<body>
+  <main class="container">
+	<h1>Timer</h1>
+  
+<div class="timer-wrapper">
+
+    <svg class="progress-ring" viewBox="0 0 220 220">
+
+        <circle
+            class="progress-background"
+            cx="110"
+            cy="110"
+            r="90"
+        ></circle>
+
+        <circle
+            class="progress-bar"
+            id="progress"
+            cx="110"
+            cy="110"
+            r="90"
+        ></circle>
+
+    </svg>
+
+    <div class="timer" id="timer">01:30</div>
+
+</div>
+  <div class="presents">
+    <button onclick="setTimer(30)">30s</button>
+    <button onclick="setTimer(60)">60s</button>
+    <button onclick="setTimer(90)">90s</button>
+    <button onclick="setTimer(120)">120s</button>
+  </div>
+
+  <div class="controls">
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">pause</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+    </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
